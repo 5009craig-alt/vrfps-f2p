@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b14c67909fd4ca54495b27632309c50b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 270649
+  packageName: VR FPS Kit
+  packageVersion: 11.2.0
+  assetPath: Assets/VRFPS Kit/Prefabs/Objects/Player/Player Skins/Skeletons/VR IK
+    Rig.prefab
+  uploadId: 809186

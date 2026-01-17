@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5bb94e82b0be2fb419d68f4d8972cfb6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 270649
+  packageName: VR FPS Kit
+  packageVersion: 11.2.0
+  assetPath: Assets/VRFPS Kit/Scripts/World/Sound/AudioDistancePassFilter.cs
+  uploadId: 809186
